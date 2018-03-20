@@ -7,6 +7,7 @@ A Grand Feast is an Interactive Sculpture that cries to be alone. Consisting of 
 Vimeo:
 <br>
 https://vimeo.com/260895480
+<br>
 password: amoresensitiveduchamp
 <br>
 <br>
