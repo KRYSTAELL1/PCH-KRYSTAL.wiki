@@ -2,7 +2,8 @@ Idea #1:
 <br> 
 **Extension to Grand Feast **
 <br> 
-Mission: 1) Elevate the height and extend surroundings of the Grand Feast
+Mission: 
+1) Elevate the height and extend surroundings of the Grand Feast
 2) Change distance sensor to gesture sensor to achieve a (playing with each spirit experience ex. tickling it)
 <br> 
 <a href="https://ibb.co/bZcw2H"><img src="https://preview.ibb.co/bJB0Ux/IMG_8468.jpg" alt="IMG_8468" border="0"></a>
