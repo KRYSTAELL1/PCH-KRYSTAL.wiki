@@ -9,7 +9,6 @@
 Video Link:
  <p>
 https://vimeo.com/263289286
- <p>
 password: agrandfeast
  <p>
 The changes I made from Iteration #1 to Iteration #2 is the reactive part to the piece in Processing. Instead of the triggering visuals, I stuck to my original sketch idea and triggered giggling sounds based on the audience's distance from the sculpture. 
