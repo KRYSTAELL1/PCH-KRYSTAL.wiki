@@ -16,4 +16,6 @@ Make a 3D Sculpture/ Collage
 <a href="https://ibb.co/h8iEpx"><img src="https://preview.ibb.co/crNkwc/IMG_8471.jpg" alt="IMG_8471" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload multiple image</a><br />
 <br> 
 Research
+<br> 
 http://juliepeppito.com/sculpture/
+http://www.shannonmcbride.com/2719035-sweet-tooth-series#4
