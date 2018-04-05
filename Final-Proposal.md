@@ -27,8 +27,11 @@ Make a 3D Sculpture/ Collage encased in box
 <br> 
 Materials:
 Open Door sensor
+<br> 
 Clay/Plaster/Found material
+<br> 
 String
+<br> 
 plexi glass 
 
 Research
