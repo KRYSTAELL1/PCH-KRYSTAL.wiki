@@ -34,4 +34,5 @@ plexi glass
 Research
 <br> 
 http://juliepeppito.com/sculpture/
+<br> 
 http://www.shannonmcbride.com/2719035-sweet-tooth-series#4
